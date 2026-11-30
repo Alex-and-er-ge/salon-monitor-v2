@@ -1,0 +1,26 @@
+# Мониторинг Гданьска: отдельные помещения (до 4500 zł/мес, этажи кроме ТЦ — parter)
+# Ссылки выдачи можно менять/добавлять; по одной на строку.
+# Важно: на сайтах фильтры иногда сбрасываются или меняют формат — проверяйте результаты в браузере.
+
+https://www.olx.pl/nieruchomosci/biura-lokale/wynajem/gdansk/?search%5Border%5D=created_at:desc&search%5Bfilter_float_price:from%5D=10&search%5Bfilter_float_price:to%5D=4500&search%5Bfilter_enum_type%5D%5B0%5D=handlowe&search%5Bfilter_enum_type%5D%5B1%5D=uslugowe&search%5Bfilter_float_m:from%5D=10
+
+https://www.otodom.pl/pl/wyniki/wynajem/lokal/pomorskie/gdansk/gdansk/gdansk?limit=36&priceMin=10&priceMax=4500&areaMin=10&by=LATEST&direction=DESC
+
+https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/gdansk/ai,10_4500,qi,10_,wi,450_101.html
+
+https://gratka.pl/nieruchomosci/lokale-uzytkowe/lokale-uzytkowe/gdansk/wynajem?cena-calkowita:max=4500&cena-calkowita:min=10&powierzchnia-w-m2:min=10&categories%5B0%5D=inne-obiekty
+
+https://www.morizon.pl/do-wynajecia/komercyjne/lokale-uzytkowe/gdansk/?ps%5Bliving_area_from%5D=10&ps%5Bprice_from%5D=10&ps%5Bprice_to%5D=4500&ps%5Bsub_type%5D=inne-obiekty
+
+https://adresowo.pl/f/nieruchomosci-komercyjne-wynajem/gdansk/
+
+https://gdansk.nieruchomosci-online.pl/szukaj.html?3,lokal-uzytkowy,wynajem,,Gda%C5%84sk:7183
+
+# Отдельные выдачи по креслам/рабочим местам (OLX, отдельные поисковые выдачи)
+https://www.olx.pl/nieruchomosci/biura-lokale/wynajem/gdansk/q-stanowiska-fryzjerskiego/
+https://www.olx.pl/nieruchomosci/biura-lokale/wynajem/gdansk/q-stanowisko-fryzjerskie/
+https://www.olx.pl/nieruchomosci/biura-lokale/wynajem/gdansk/q-stanowisko-barberskie/
+
+# Ищите фразы: "fotel fryzjerski wynajem", "stanowisko fryzjerskie wynajem",
+# "miejsce dla fryzjera", "podnajem stanowiska fryzjerskiego".
+# Строка "sale: URL" по-прежнему означает продажу готового салона/бизнеса.
