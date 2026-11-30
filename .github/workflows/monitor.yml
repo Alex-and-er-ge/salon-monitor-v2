@@ -1,0 +1,43 @@
+name: salon-monitor
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # GitHub не умеет "каждые 25 мин"; 20 мин ближе всего
+  workflow_dispatch: {}
+concurrency:
+  group: salon-monitor
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore state (seen.json)
+        uses: actions/cache/restore@v4
+        with:
+          path: seen.json
+          key: state-${{ github.run_id }}
+          restore-keys: state-
+      - name: Run monitor
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          MAX_PRICE: "4500"
+          MIN_AREA: "10"
+          MIN_FIT: "1"
+          CHAIR_MAX_PRICE: "0"
+          RUN_BUDGET_MIN: "15"
+        run: python monitor_updated.py
+      - name: Save state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: seen.json
+          key: state-${{ github.run_id }}
