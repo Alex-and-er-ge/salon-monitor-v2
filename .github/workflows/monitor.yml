@@ -1,7 +1,7 @@
 name: salon-monitor
 on:
   schedule:
-    - cron: "*/20 * * * *"   # GitHub не умеет "каждые 25 мин"; 20 мин ближе всего
+    - cron: "*/30 * * * *"   # GitHub не умеет "каждые 25 мин"; 20 мин ближе всего
   workflow_dispatch: {}
 concurrency:
   group: salon-monitor
@@ -9,7 +9,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
