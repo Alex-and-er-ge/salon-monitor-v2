@@ -1,10 +1,10 @@
-name: salon-monitor
+name: salon-monitor-v2
 on:
   schedule:
     - cron: "*/30 * * * *"   # GitHub не умеет "каждые 25 мин"; 20 мин ближе всего
   workflow_dispatch: {}
 concurrency:
-  group: salon-monitor
+  group: salon-monitor-v2
   cancel-in-progress: false
 jobs:
   run:
